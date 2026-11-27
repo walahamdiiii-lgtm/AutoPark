@@ -1,0 +1,8 @@
+customtkinter>=5.2
+easyocr
+numpy
+opencv-python-headless
+mysql-connector-python
+ultralytics
+Pillow
+pyinstaller
